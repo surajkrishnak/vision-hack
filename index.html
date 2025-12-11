@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VISION HACK 2026</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter font family for a clean, institutional look -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap');
+        
+        /* Define Tricolor Theme Colors */
+        .color-saffron { color: #FF9933; }
+        .bg-saffron { background-color: #FF9933; }
+        .border-saffron { border-color: #FF9933; }
+
+        .color-green { color: #138808; }
+        .bg-green { background-color: #138808; }
+        .border-green { border-color: #138808; }
+
+        .card-shadow { box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F9F9F9; /* Off-white base for clarity */
+            color: #333;
+            /* --- BACKGROUND IMAGE ADDITION --- */
+            /* Using a placeholder image for a subtle grid/line effect */
+            background-image: url('images.jpg');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center center;
+            position: relative; 
+        }
+
+        /* Essential: Add a semi-transparent overlay to ensure text readability */
+        body::before {
+            content: '';
+            position: fixed; /* Use fixed so it covers the entire viewport */
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            /* Semi-transparent overlay matching the body background color */
+            background-color: rgba(249, 249, 249, 0.85); 
+            z-index: -1; /* Place behind the content */
+        }
+        
+        /* Ensure the main content sits above the overlay */
+        #app {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Responsive adjustments for the title */
+        .hero-title {
+            font-size: 3rem; /* Default for mobile */
+            line-height: 1.1;
+        }
+
+        @media (min-width: 768px) {
+            .hero-title {
+                font-size: 5rem; /* Large for desktop */
+            }
+        }
+    </style>
+</head>
+<body class="selection:bg-green selection:text-white">
+
+    <div id="app" class="min-h-screen flex flex-col items-center">
+
+        <!-- Header/Navigation - Clean Green Bar -->
+        <header class="w-full bg-white border-b-4 border-green p-4 md:p-6 shadow-md">
+            <h1 class="text-2xl font-black tracking-wider uppercase color-green">VISION HACK <span class="color-saffron">2026</span></h1>
+        </header>
+
+        <!-- Main Content Grid -->
+        <main class="w-full max-w-7xl mx-auto p-4 md:p-8">
+
+            <!-- 1. LANDING PAGE (HERO SECTION) -->
+            <section id="hero" class="mb-16 pt-8">
+                <div class="flex flex-col md:flex-row gap-10 items-center">
+                    
+                    <!-- Title and Description Column -->
+                    <div class="md:w-3/5 w-full order-2 md:order-1">
+                        <h1 class="hero-title font-extrabold uppercase mb-4 tracking-tight">
+                            VISION HACK <span class="color-saffron">2026</span>
+                        </h1>
+                        <h2 class="text-xl md:text-3xl font-light tracking-wide color-green mb-8">
+                            State Level Hackathon in association with MuLearn Thrissur Colleges
+                        </h2>
+                        
+                        <!-- Clean Text Block - White Background with Green Border -->
+                        <div class="bg-white border-2 border-green p-6 rounded-lg card-shadow mb-8">
+                            <p class="font-semibold text-base md:text-lg">
+                                OFFICIAL EVENT NOTICE
+                            </p>
+                            <p class="mt-3 leading-relaxed">
+                                Teams from any college can participate. AI tools can be used during development. Themes and problem statements will be given on the spot. Build web or app solutions in a focused vibe-coding format.
+                            </p>
+                        </div>
+                        
+                        <!-- Buttons - Green Primary, Saffron Secondary -->
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <button onclick="document.getElementById('registration').scrollIntoView({ behavior: 'smooth' });"
+                                class="w-full sm:w-auto px-8 py-3 text-lg font-bold uppercase bg-green text-white rounded-lg border-2 border-green hover:bg-white hover:text-green transition-colors duration-200 card-shadow">
+                                Early Registration
+                            </button>
+                            <button onclick="document.getElementById('details').scrollIntoView({ behavior: 'smooth' });"
+                                class="w-full sm:w-auto px-8 py-3 text-lg font-bold uppercase bg-saffron text-white rounded-lg border-2 border-saffron hover:bg-white hover:text-saffron transition-colors duration-200 card-shadow">
+                                Event Details
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Logo Placeholder Column -->
+                    <div class="md:w-2/5 w-full flex justify-center md:justify-end items-center p-4 order-1 md:order-2">
+                        <div class="bg-white border-4 border-saffron p-8 w-64 h-64 flex flex-col items-center justify-center text-center rounded-full shadow-xl">
+                            <div class="text-8xl color-green mb-2">🚀</div>
+                            <p class="font-bold uppercase color-green">VISION HACK</p>
+                            <!-- Logo text is clean -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Official Separator Rule - Green -->
+            <hr class="border-t-4 border-green opacity-50 my-16">
+
+            <!-- 2. EVENT DETAILS SECTION -->
+            <section id="details" class="mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold uppercase mb-8 border-b-4 border-saffron inline-block pb-1 color-green">
+                    02. EVENT SPECIFICATIONS
+                </h2>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                    <!-- Card 1: Date -->
+                    <div class="bg-white border-l-8 border-green p-6 rounded-lg card-shadow h-40 flex flex-col justify-between">
+                        <p class="text-xs font-semibold uppercase text-gray-500">SCHEDULE RELEASE PENDING</p>
+                        <p class="text-3xl font-extrabold color-green">JANUARY <span class="color-saffron">2026</span></p>
+                        <p class="text-sm font-medium"></p>
+                    </div>
+
+                    <!-- Card 2: Venue -->
+                    <div class="bg-white border-l-8 border-saffron p-6 rounded-lg card-shadow h-40 flex flex-col justify-between">
+                        <p class="text-xs font-semibold uppercase text-gray-500">LOCATION ACCESS</p>
+                        <p class="text-3xl font-extrabold color-green">GEC THRISSUR</p>
+                        <p class="text-sm font-medium">Thrissur Colleges Zone.</p>
+                    </div>
+
+                    <!-- Card 3: Prize Pool (Updated) -->
+                    <div class="bg-white border-l-8 border-green p-6 rounded-lg card-shadow h-40 flex flex-col justify-between">
+                        <p class="text-xs font-semibold uppercase text-gray-500">PRIZES</p>
+                        <p class="text-xl font-extrabold color-saffron">1ST: ₹15,000</p>
+                        <p class="text-xl font-extrabold color-green">2ND: ₹7,500</p>
+                    </div>
+
+                    <!-- Card 4: Recognition (Updated) -->
+                    <div class="bg-white border-l-8 border-saffron p-6 rounded-lg card-shadow h-40 flex flex-col justify-between">
+                        <p class="text-xs font-semibold uppercase text-gray-500">CERTIFICATION</p>
+                        <p class="text-lg font-bold color-green">District level recognition and certificate.</p>
+                        <p class="text-sm">College association endorsement.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Official Separator Rule - Saffron -->
+            <hr class="border-t-4 border-saffron opacity-50 my-16">
+
+            <!-- 3. REGISTRATION SECTION (CLEAN FORM) -->
+            <section id="registration" class="mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold uppercase mb-8 border-b-4 border-green inline-block pb-1 color-saffron">
+                    03. MANDATORY ACCESS FORM
+                </h2>
+
+                <!-- Registration Block Container -->
+                <div class="bg-white border-2 border-saffron p-6 md:p-10 rounded-xl card-shadow">
+                    <h3 class="text-2xl font-bold uppercase mb-8 color-green">OFFICIAL EARLY ACCESS REGISTRATION</h3>
+                    <form id="earlyRegistrationForm" class="space-y-6">
+
+                        <!-- Main Contact Info -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <label class="block">
+                                <span class="text-xs font-semibold uppercase text-gray-700">Full Name (Lead Applicant)</span>
+                                <input type="text" id="name" required
+                                    class="w-full bg-gray-50 mt-1 border border-gray-300 p-3 rounded-md focus:outline-none focus:border-green focus:ring-1 focus:ring-green">
+                            </label>
+                            <label class="block">
+                                <span class="text-xs font-semibold uppercase text-gray-700">Affiliated College</span>
+                                <input type="text" id="college" required
+                                    class="w-full bg-gray-50 mt-1 border border-gray-300 p-3 rounded-md focus:outline-none focus:border-green focus:ring-1 focus:ring-green">
+                            </label>
+                            <label class="block">
+                                <span class="text-xs font-semibold uppercase text-gray-700">Branch / Department</span>
+                                <input type="text" id="branch" required
+                                    class="w-full bg-gray-50 mt-1 border border-gray-300 p-3 rounded-md focus:outline-none focus:border-green focus:ring-1 focus:ring-green">
+                            </label>
+                            <label class="block">
+                                <span class="text-xs font-semibold uppercase text-gray-700">Contact Phone Number</span>
+                                <input type="tel" id="phone" required
+                                    class="w-full bg-gray-50 mt-1 border border-gray-300 p-3 rounded-md focus:outline-none focus:border-green focus:ring-1 focus:ring-green">
+                            </label>
+                            <label class="block md:col-span-2">
+                                <span class="text-xs font-semibold uppercase text-gray-700">Official Email Address</span>
+                                <input type="email" id="email" required
+                                    class="w-full bg-gray-50 mt-1 border border-gray-300 p-3 rounded-md focus:outline-none focus:border-green focus:ring-1 focus:ring-green">
+                            </label>
+                        </div>
+
+                        <!-- Team Members (Dynamic) -->
+                        <div class="mt-8 border-t-2 border-b-2 border-gray-200 py-6">
+                            <p class="text-base font-bold uppercase mb-4 color-saffron">Team Members (Maximum 3, excluding Lead)</p>
+                            <div id="teamMembersContainer" class="space-y-4">
+                                <!-- Initial member fields will be added by JS -->
+                            </div>
+                            <button type="button" onclick="addTeamMemberField()"
+                                class="mt-4 px-4 py-2 text-sm font-bold uppercase bg-green text-white rounded-md hover:bg-opacity-90 transition-colors duration-150 shadow">
+                                + Add Team Member
+                            </button>
+                        </div>
+
+                        <!-- Submission Button -->
+                        <div class="pt-6">
+                            <button type="submit"
+                                class="w-full px-6 py-4 text-xl font-extrabold uppercase bg-saffron text-white rounded-lg border-2 border-saffron hover:bg-white hover:text-saffron transition-colors duration-200 shadow-lg">
+                                REGISTER EARLY
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <!-- Confirmation Block (Hidden by default) -->
+                    <div id="confirmationBlock" class="bg-green text-white p-10 rounded-xl hidden">
+                        <p class="text-3xl font-extrabold uppercase mb-4 color-saffron">REGISTRATION CONFIRMED</p>
+                        <p class="text-xl font-medium">
+                            Your early registration has been received. Official college-supported registration steps and official document verification will be shared soon via the provided email address.
+                        </p>
+                        <p class="text-sm font-light mt-4">
+                            THANK YOU. AWAIT FURTHER NOTICE.
+                        </p>
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+
+        <!-- 4. FOOTER -->
+        <footer class="w-full bg-gray-800 text-white mt-auto border-t-4 border-green p-6 md:p-8">
+            <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center">
+                
+                <!-- Copyright/Notice -->
+                <div class="mb-4 md:mb-0">
+                    <p class="text-sm font-light uppercase">
+                        AN EARLY-ACCESS WEBSITE FOR VISION HACK 2026. OFFICIAL PORTAL LAUNCHING SOON.
+                    </p>
+                </div>
+                
+                <!-- Contact and Association Info -->
+                <div class="text-right space-y-2">
+                    <p class="text-sm font-bold uppercase">Contact: <a href="mailto:visionhack@gmail.com" class="underline color-saffron">visionhack@gmail.com</a></p>
+                    <div class="flex items-center justify-end space-x-4">
+                        <!-- Removed MuLearn logo reference -->
+                        <span class="text-xs font-light">Association Info</span>
+                    </div>
+                    <p class="text-xs font-light">District Colleges Association Info P/H</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JAVASCRIPT FOR FORM HANDLING AND DYNAMIC FIELDS -->
+    <script>
+        const form = document.getElementById('earlyRegistrationForm');
+        const confirmationBlock = document.getElementById('confirmationBlock');
+        const teamMembersContainer = document.getElementById('teamMembersContainer');
+        let memberCount = 0; // Starts at 0, max 3
+
+        // Function to create one set of team member fields
+        function createTeamMemberField(index) {
+            const memberId = `member-${index}`;
+            const div = document.createElement('div');
+            // Updated class for clean design
+            div.className = 'grid grid-cols-1 md:grid-cols-3 gap-4 bg-gray-100 p-4 rounded-md border border-gray-300'; 
+            div.innerHTML = `
+                <label class="block">
+                    <span class="text-xs font-semibold uppercase text-gray-700">Member ${index + 1} Name</span>
+                    <input type="text" name="${memberId}-name" required
+                        class="w-full bg-white mt-1 border border-gray-300 p-2 text-sm rounded-md focus:outline-none focus:border-saffron focus:ring-1 focus:ring-saffron">
+                </label>
+                <label class="block">
+                    <span class="text-xs font-semibold uppercase text-gray-700">Member ${index + 1} College</span>
+                    <input type="text" name="${memberId}-college" required
+                        class="w-full bg-white mt-1 border border-gray-300 p-2 text-sm rounded-md focus:outline-none focus:border-saffron focus:ring-1 focus:ring-saffron">
+                </label>
+                <label class="block flex items-end">
+                    <span class="text-xs font-semibold uppercase text-gray-700 sr-only">Member ${index + 1} Branch</span>
+                    <input type="text" name="${memberId}-branch" placeholder="Branch" required
+                        class="w-full bg-white mt-1 border border-gray-300 p-2 text-sm rounded-md focus:outline-none focus:border-saffron focus:ring-1 focus:ring-saffron">
+                    <button type="button" onclick="removeTeamMemberField(this.parentNode.parentNode, ${index})" 
+                        class="ml-2 px-3 py-1 text-xs font-bold bg-saffron text-white rounded-md hover:bg-red-600 transition-colors duration-150">X</button>
+                </label>
+            `;
+            return div;
+        }
+
+        // Adds a new team member field
+        function addTeamMemberField() {
+            if (memberCount < 3) {
+                const newField = createTeamMemberField(memberCount);
+                teamMembersContainer.appendChild(newField);
+                memberCount++;
+            } else {
+                showTemporaryMessage("Maximum of 3 team members reached (excluding the lead applicant).", 4000);
+            }
+        }
+
+        // Removes a team member field
+        function removeTeamMemberField(element, removedIndex) {
+            element.remove();
+            memberCount--;
+            // Note: In a production app, more complex re-indexing would be needed for field names.
+        }
+
+        // Handles form submission
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Visual feedback: Hide form, show confirmation block
+            form.classList.add('hidden');
+            confirmationBlock.classList.remove('hidden');
+
+            // Scroll to the confirmation message
+            confirmationBlock.scrollIntoView({ behavior: 'smooth' });
+        });
+
+        // Simple temporary message box (replaces alert())
+        function showTemporaryMessage(message, duration) {
+            let messageBox = document.getElementById('messageBox');
+            if (!messageBox) {
+                messageBox = document.createElement('div');
+                messageBox.id = 'messageBox';
+                // Updated class for clean design message box
+                messageBox.className = 'fixed top-4 right-4 bg-white text-gray-800 p-4 rounded-lg border-l-4 border-saffron shadow-lg transition-opacity duration-300 opacity-0 z-50';
+                document.body.appendChild(messageBox);
+            }
+            messageBox.textContent = message;
+            messageBox.classList.remove('hidden');
+            setTimeout(() => {
+                messageBox.style.opacity = '1';
+            }, 10);
+            
+            setTimeout(() => {
+                messageBox.style.opacity = '0';
+                setTimeout(() => messageBox.classList.add('hidden'), 300);
+            }, duration);
+        }
+
+    </script>
+</body>
+</html>
